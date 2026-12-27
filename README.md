@@ -1,0 +1,51 @@
+<div align="center">
+
+# 你好，我是 wwwqqs37 👋
+
+中国科学技术大学 · 计算机科学与技术 · 本科在读
+
+</div>
+
+## 关于我
+
+- 🎓 中国科学技术大学计算机科学与技术专业本科生
+- 💻 喜欢把想法做成能跑起来的小工具：命令行、终端小游戏、算法可视化
+- 🌱 正在深入：C 语言与系统编程、数据结构与算法
+- 🔍 喜欢读开源代码，偶尔修 bug
+
+## 技能
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## 项目
+
+| 项目 | 说明 | 技术 |
+| --- | --- | --- |
+| [terminal-pet](https://github.com/wwwqqs37/terminal-pet) | 住在终端里的像素宠物，零依赖 CLI，会因为你提交代码而开心 | Node.js |
+| [algo-visualizer](https://github.com/wwwqqs37/algo-visualizer) | 排序与寻路算法可视化，纯前端零构建，可直接开 GitHub Pages | JavaScript · Canvas |
+| [snake-c](https://github.com/wwwqqs37/snake-c) | 跨平台终端贪吃蛇，ANSI 彩色，逻辑与渲染分离 | C |
+
+## 开源贡献
+
+<!-- 提交 PR 后把下面这段取消注释并填上编号
+- [TokenTracker](https://github.com/xiufengsun/TokenTracker)：修复 Windows 下漏读词元工坊桌面端 harness 会话目录的问题（[#编号](PR 链接)）
+-->
+
+## 统计
+
+![stats](https://github-readme-stats.vercel.app/api?username=wwwqqs37&show_icons=true&hide_border=true)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wwwqqs37&layout=compact&hide_border=true)
+
+## 联系方式
+
+- 邮箱：<!-- TODO: 填你的邮箱 -->
+- 博客：<!-- TODO: 填你的博客，没有就删掉这一行 -->
+
+---
+
+<div align="center">如果这些项目对你有用，欢迎点个 star ⭐</div>
