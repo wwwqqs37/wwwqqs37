@@ -31,6 +31,7 @@
 | [algo-visualizer](https://github.com/wwwqqs37/algo-visualizer) | 排序与寻路算法可视化，纯前端零构建，可直接开 GitHub Pages | JavaScript · Canvas |
 | [snake-c](https://github.com/wwwqqs37/snake-c) | 跨平台终端贪吃蛇，ANSI 彩色，逻辑与渲染分离 | C |
 | [oj-trainer](https://github.com/wwwqqs37/oj-trainer) | 零依赖 C 语言在线评测：41 道题 + 参考解 + 246 组隐藏测试，判题引擎、本地 Web 界面与自检脚本齐全 | Node.js · C · Python |
+| [raytracer-c](https://github.com/wwwqqs37/raytracer-c) | C11 蒙特卡洛光线追踪器：486 个球、三种材质、景深；BVH 加速 8.7× 且与线性列表输出逐字节一致，63 个断言的单测 | C |
 
 ## 开源贡献
 
