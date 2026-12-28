@@ -34,6 +34,7 @@
 | [raytracer-c](https://github.com/wwwqqs37/raytracer-c) | C11 蒙特卡洛光线追踪器：486 个球、三种材质、景深；BVH 加速 8.7× 且与线性列表输出逐字节一致，63 个断言的单测 | C |
 | [wal-kv](https://github.com/wwwqqs37/wal-kv) | 带预写日志的持久化键值存储：CRC 校验、撕裂尾部恢复、压实、行协议服务与 CLI；压实从 24.6 秒优化到 0.845 秒 | Node.js |
 | [mini-git](https://github.com/wwwqqs37/mini-git) | 从零实现的 Git 核心子集：对象存储、暂存区、树、提交、分支；对象 id 与真实 git 逐字节一致，37 个单测由真实 git 当裁判 | Node.js |
+| [regex-engine](https://github.com/wwwqqs37/regex-engine) | 从零实现的正则引擎：解析器 + 回溯匹配器；用原生 RegExp 当裁判做差分测试（2.9 万次 exec 比对 + 10 万组随机模糊测试全一致） | Node.js |
 
 ## 开源贡献
 
