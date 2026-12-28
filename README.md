@@ -26,6 +26,7 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [life-lab](https://github.com/wwwqqs37/life-lab)（[在线体验](https://wwwqqs37.github.io/life-lab/)） | Particle Life 人工生命涌现模拟器：空间哈希网格 O(N) 加速（540 粒子实测提速 4.4–5.0×，与暴力 O(N²) 误差 < 1e-9）、可点击编辑 5×5 非对称交互矩阵、4 套涌现预设与随机演化 | JavaScript · Canvas · Emergence |
 | [grav-lab](https://github.com/wwwqqs37/grav-lab)（[在线体验](https://wwwqqs37.github.io/grav-lab/)） | N-Body 引力沙盒与辛积分器实验台：Barnes-Hut 四叉树（O(N log N)，可实时可视化网格划分，222 体星系碰撞加速 4.6–5.3×）、三体 8 字形稳定解、Euler / Velocity Verlet / RK4 对比与实时能量漂移图 ΔE/|E₀|；纯函数物理核心带 
 ode --test 单测与三平台 CI | JavaScript · Canvas · Physics |
 | [stat-lab](https://github.com/wwwqqs37/stat-lab)（[在线体验](https://wwwqqs37.github.io/stat-lab/)） | 零依赖交互式概率统计与机器学习直觉实验台（灵感来自 Seeing Theory）：手绘 PDF 中心极限定理、Wald vs Wilson 置信区间覆盖率、Beta-Binomial 贝叶斯更新、Ridge 与梯度下降等高线轨迹、蒙特卡洛对偶变量方差缩减；纯函数数值核心带 
