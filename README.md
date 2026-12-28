@@ -26,6 +26,8 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [opt-lab](https://github.com/wwwqqs37/opt-lab)（[在线体验](https://wwwqqs37.github.io/opt-lab/)） | 2D 机器学习优化器同场竞技场：SGD / Momentum / Nesterov / AdaGrad / RMSProp / Adam 在 Rosenbrock / Himmelblau / Beale / 鞍点曲面上实时竞速，支持点击空投重跑与 `log₁₀ Loss` 收敛曲线；精确解析梯度经中心差分单测校验 | JavaScript · Canvas · ML Optimization |
+| [rd-lab](https://github.com/wwwqqs37/rd-lab)（[在线体验](https://wwwqqs37.github.io/rd-lab/)） | Gray–Scott 图灵斑图反应扩散 PDE 实验室：9 点各向同性拉普拉斯算子、可点击 `(F, k)` 参数相图、4 套科学配色与 5 类预设（珊瑚迷宫/细胞分裂/螺旋波/斑马蠕虫/豹纹斑点）；纯 Float32Array 核心带 `node --test` 单测与三平台 CI | JavaScript · Canvas · PDE |
 | [fluid-lab](https://github.com/wwwqqs37/fluid-lab)（[在线体验](https://wwwqqs37.github.io/fluid-lab/)） | 2D 不可压缩 Navier–Stokes 欧拉流体模拟实验台（Stable Fluids）：半拉格朗日平流 + 28 次 Gauss–Seidel 压力投影、涡量增强、卡门涡街/双股对冲/静水墨池预设、涡量场 ω 热图与速度矢量叠加；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · CFD |
 | [wave-lab](https://github.com/wwwqqs37/wave-lab)（[在线体验](https://wwwqqs37.github.io/wave-lab/)） | 二维波动方程 FDTD 光学实验台（灵感来自 Falstad Ripple Tank）：双缝干涉/单缝衍射/凸透镜聚焦/双源相干、远场接收屏实时光强曲线 ⟨u²⟩ 与一阶 Mur 吸收边界；纯 Float32Array 核心带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Optics |
 | [sand-lab](https://github.com/wwwqqs37/sand-lab)（[在线体验](https://wwwqqs37.github.io/sand-lab/)） | 物理化学落沙元胞沙盒（灵感来自 The Powder Toy）：12 种交互元素、密度置换（沙 > 水 > 原油）、双缓冲 2D 热传导与热成像视图、相变（沸腾/冷凝/结冰/融化）及岩浆+水/强酸腐蚀反应；纯 TypedArray 核心带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Thermodynamics |
