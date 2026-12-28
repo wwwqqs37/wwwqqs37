@@ -30,7 +30,7 @@
 | [terminal-pet](https://github.com/wwwqqs37/terminal-pet) | 住在终端里的像素宠物，零依赖 CLI，会因为你提交代码而开心 | Node.js |
 | [algo-visualizer](https://github.com/wwwqqs37/algo-visualizer) | 排序与寻路算法可视化，纯前端零构建，可直接开 GitHub Pages | JavaScript · Canvas |
 | [snake-c](https://github.com/wwwqqs37/snake-c) | 跨平台终端贪吃蛇，ANSI 彩色，逻辑与渲染分离 | C |
-| [oj-trainer](https://github.com/wwwqqs37/oj-trainer) | C 语言可判题题库：41 道题 + 参考解 + 246 组隐藏测试，带一键自检脚本 | C · Python |
+| [oj-trainer](https://github.com/wwwqqs37/oj-trainer) | 零依赖 C 语言在线评测：41 道题 + 参考解 + 246 组隐藏测试，判题引擎、本地 Web 界面与自检脚本齐全 | Node.js · C · Python |
 
 ## 开源贡献
 
