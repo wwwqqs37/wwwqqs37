@@ -26,6 +26,8 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [grav-lab](https://github.com/wwwqqs37/grav-lab)（[在线体验](https://wwwqqs37.github.io/grav-lab/)） | N-Body 引力沙盒与辛积分器实验台：Barnes-Hut 四叉树（O(N log N)，可实时可视化网格划分，222 体星系碰撞加速 4.6–5.3×）、三体 8 字形稳定解、Euler / Velocity Verlet / RK4 对比与实时能量漂移图 ΔE/|E₀|；纯函数物理核心带 
+ode --test 单测与三平台 CI | JavaScript · Canvas · Physics |
 | [stat-lab](https://github.com/wwwqqs37/stat-lab)（[在线体验](https://wwwqqs37.github.io/stat-lab/)） | 零依赖交互式概率统计与机器学习直觉实验台（灵感来自 Seeing Theory）：手绘 PDF 中心极限定理、Wald vs Wilson 置信区间覆盖率、Beta-Binomial 贝叶斯更新、Ridge 与梯度下降等高线轨迹、蒙特卡洛对偶变量方差缩减；纯函数数值核心带 
 ode --test 单测与三平台 CI | JavaScript · Canvas · Statistics |
 | [mirror-universe](https://github.com/wwwqqs37/mirror-universe)（[在线访问](https://wwwqqs37.github.io/mirror-universe/)） | Y2K 复古个人成长规划空间：愿景/今日计划/心愿收藏（6 张手绘低像素风景明信片 + 本地上传）/每周回顾/首页总览，内嵌移植自 	erminal-pet 的互动电子宠物、网易云/QQ 音乐角与 88×31 个人彩蛋徽章墙 | HTML · CSS · JS · GitHub Pages |
