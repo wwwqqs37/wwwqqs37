@@ -4,6 +4,8 @@
 
 中国科学技术大学 · 数据科学（DS）· 本科在读
 
+🚀 **总门户**：[Interactive Science & AI Lab Hub](https://wwwqqs37.github.io/lab-hub/)（一键浏览全部 11 个零依赖交互科学实验室 + `mirror-universe`）
+
 </div>
 
 ## 关于我
@@ -26,6 +28,8 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [lab-hub](https://github.com/wwwqqs37/lab-hub)（[在线访问](https://wwwqqs37.github.io/lab-hub/)） | 交互式科学计算与 AI 实验室总门户：聚合全部 11 个交互实验室与 `mirror-universe`，支持学科分类筛选、关键词搜索与专属 SVG 缩略图 | HTML · CSS · JS · GitHub Pages |
+| [neural-lab](https://github.com/wwwqqs37/neural-lab)（[在线体验](https://wwwqqs37.github.io/neural-lab/)） | 2D 神经网络决策边界实验台：纯 `Float64Array` 手写 MLP 反向传播 + Adam + L2 正则、实时决策边界热图与权重拓扑图、同心圆/XOR/双月弯/双螺旋；中心差分校验梯度误差 < 1e-7，同心圆与 XOR 达 100% 准确率 | JavaScript · Canvas · Deep Learning |
 | [chaos-lab](https://github.com/wwwqqs37/chaos-lab)（[在线体验](https://wwwqqs37.github.io/chaos-lab/)） | RK4 混沌动力学与非线性系统实验室：5 组微扰双摆（蝴蝶效应）、可拖拽旋转洛伦兹 3D 双轨吸引子、Logistic 分岔图与李雅普诺夫指数 `λ(r)`（标注 `r∞≈3.5699` 与周期 3 窗口）；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Chaos |
 | [fourier-lab](https://github.com/wwwqqs37/fourier-lab)（[在线体验](https://wwwqqs37.github.io/fourier-lab/)） | 傅里叶级数本轮绘形与复数 DFT 频谱实验室（灵感来自 3Blue1Brown）：自由手绘任意闭合图形自动弧长重采样、实时旋转本轮合成、`N=1..128` 谐波截断、`|cₖ|` 频谱柱状图与帕塞瓦尔能量占比；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Signal Processing |
 | [opt-lab](https://github.com/wwwqqs37/opt-lab)（[在线体验](https://wwwqqs37.github.io/opt-lab/)） | 2D 机器学习优化器同场竞技场：SGD / Momentum / Nesterov / AdaGrad / RMSProp / Adam 在 Rosenbrock / Himmelblau / Beale / 鞍点曲面上实时竞速，支持点击空投重跑与 `log₁₀ Loss` 收敛曲线；精确解析梯度经中心差分单测校验 | JavaScript · Canvas · ML Optimization |
