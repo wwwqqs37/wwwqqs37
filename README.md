@@ -48,8 +48,7 @@
 
 ## 联系方式
 
-- 邮箱：<!-- TODO: 填你的邮箱 -->
-- 博客：<!-- TODO: 填你的博客，没有就删掉这一行 -->
+- 邮箱：[wqs24@mail.ustc.edu.cn](mailto:wqs24@mail.ustc.edu.cn) / [3256926587@qq.com](mailto:3256926587@qq.com)
 
 ---
 
