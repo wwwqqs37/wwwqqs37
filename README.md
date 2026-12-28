@@ -30,11 +30,12 @@
 | [terminal-pet](https://github.com/wwwqqs37/terminal-pet) | 住在终端里的像素宠物，零依赖 CLI，会因为你提交代码而开心 | Node.js |
 | [algo-visualizer](https://github.com/wwwqqs37/algo-visualizer) | 排序与寻路算法可视化，纯前端零构建，可直接开 GitHub Pages | JavaScript · Canvas |
 | [snake-c](https://github.com/wwwqqs37/snake-c) | 跨平台终端贪吃蛇，ANSI 彩色，逻辑与渲染分离 | C |
+| [oj-trainer](https://github.com/wwwqqs37/oj-trainer) | C 语言可判题题库：41 道题 + 参考解 + 246 组隐藏测试，带一键自检脚本 | C · Python |
 
 ## 开源贡献
 
 - [TokenTracker](https://github.com/xiufengsun/TokenTracker)：修复 Windows 下漏读词元工坊桌面端 harness 会话目录的问题（[#1373](https://github.com/xiufengsun/TokenTracker/pull/1373)，已提交待评审）
-- [smolagents](https://github.com/huggingface/smolagents)：修复模型把原生工具调用标记漏进正文时整步作废的问题（本地分支 `fix/recover-native-tool-calls`，含 2 个回归测试；按仓库要求需先开 issue 确认后再提 PR）
+- [smolagents](https://github.com/huggingface/smolagents)：修复模型把原生工具调用标记漏进正文时整步作废的问题（[issue #3633](https://github.com/huggingface/smolagents/issues/3633) 待维护者确认；本地分支 `fix/recover-native-tool-calls`，含 2 个回归测试）
 
 ## 统计
 
