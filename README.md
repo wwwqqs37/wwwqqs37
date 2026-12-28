@@ -33,14 +33,8 @@
 
 ## 开源贡献
 
-<!-- 提交 PR 后把下面这段取消注释并填上编号
-- [TokenTracker](https://github.com/xiufengsun/TokenTracker)：修复 Windows 下漏读词元工坊桌面端 harness 会话目录的问题（[#编号](PR 链接)）
--->
-
-正在准备中的上游贡献：
-
-- [huggingface/smolagents](https://github.com/huggingface/smolagents)：修复模型把原生工具调用标记漏进正文时整步作废的问题（本地分支 `fix/recover-native-tool-calls`，含 2 个回归测试；按仓库要求需先开 issue 确认后再提 PR）
-- [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker)：修复 Windows 下漏读词元工坊桌面端 harness 会话目录的问题（本地已提交，未推）
+- [TokenTracker](https://github.com/xiufengsun/TokenTracker)：修复 Windows 下漏读词元工坊桌面端 harness 会话目录的问题（[#1373](https://github.com/xiufengsun/TokenTracker/pull/1373)，已提交待评审）
+- [smolagents](https://github.com/huggingface/smolagents)：修复模型把原生工具调用标记漏进正文时整步作废的问题（本地分支 `fix/recover-native-tool-calls`，含 2 个回归测试；按仓库要求需先开 issue 确认后再提 PR）
 
 ## 统计
 
