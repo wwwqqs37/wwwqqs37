@@ -26,6 +26,7 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [mirror-universe](https://github.com/wwwqqs37/mirror-universe)（[在线访问](https://wwwqqs37.github.io/mirror-universe/)） | Y2K 复古个人成长规划空间：愿景/今日计划/心愿收藏（6 张手绘低像素风景明信片 + 本地上传）/每周回顾/首页总览，内嵌移植自 	erminal-pet 的互动电子宠物、网易云/QQ 音乐角与 88×31 个人彩蛋徽章墙 | HTML · CSS · JS · GitHub Pages |
 | [agent-evals](https://github.com/wwwqqs37/agent-evals) | 三个 Agent 评测项目：smolagents 30 题基准（改一处后解析错误 6→0、平均步数 −7.4%）、mem0 在 LOCOMO 上的三臂对照（记忆臂 53.3% @ 447 token vs 全文臂 50.0% @ 19,120 token）、browser-use 真实网页任务 80 轮 | Python · smolagents · mem0 · browser-use |
 | [terminal-pet](https://github.com/wwwqqs37/terminal-pet) | 住在终端里的像素宠物，零依赖 CLI，会因为你提交代码而开心 | Node.js |
 | [algo-visualizer](https://github.com/wwwqqs37/algo-visualizer) | 排序与寻路算法可视化，纯前端零构建，可直接开 GitHub Pages | JavaScript · Canvas |
