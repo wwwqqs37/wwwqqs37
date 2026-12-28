@@ -26,6 +26,7 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
+| [chaos-lab](https://github.com/wwwqqs37/chaos-lab)（[在线体验](https://wwwqqs37.github.io/chaos-lab/)） | RK4 混沌动力学与非线性系统实验室：5 组微扰双摆（蝴蝶效应）、可拖拽旋转洛伦兹 3D 双轨吸引子、Logistic 分岔图与李雅普诺夫指数 `λ(r)`（标注 `r∞≈3.5699` 与周期 3 窗口）；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Chaos |
 | [fourier-lab](https://github.com/wwwqqs37/fourier-lab)（[在线体验](https://wwwqqs37.github.io/fourier-lab/)） | 傅里叶级数本轮绘形与复数 DFT 频谱实验室（灵感来自 3Blue1Brown）：自由手绘任意闭合图形自动弧长重采样、实时旋转本轮合成、`N=1..128` 谐波截断、`|cₖ|` 频谱柱状图与帕塞瓦尔能量占比；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Signal Processing |
 | [opt-lab](https://github.com/wwwqqs37/opt-lab)（[在线体验](https://wwwqqs37.github.io/opt-lab/)） | 2D 机器学习优化器同场竞技场：SGD / Momentum / Nesterov / AdaGrad / RMSProp / Adam 在 Rosenbrock / Himmelblau / Beale / 鞍点曲面上实时竞速，支持点击空投重跑与 `log₁₀ Loss` 收敛曲线；精确解析梯度经中心差分单测校验 | JavaScript · Canvas · ML Optimization |
 | [rd-lab](https://github.com/wwwqqs37/rd-lab)（[在线体验](https://wwwqqs37.github.io/rd-lab/)） | Gray–Scott 图灵斑图反应扩散 PDE 实验室：9 点各向同性拉普拉斯算子、可点击 `(F, k)` 参数相图、4 套科学配色与 5 类预设（珊瑚迷宫/细胞分裂/螺旋波/斑马蠕虫/豹纹斑点）；纯 Float32Array 核心带 `node --test` 单测与三平台 CI | JavaScript · Canvas · PDE |
