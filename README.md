@@ -4,7 +4,7 @@
 
 中国科学技术大学 · 数据科学（DS）· 本科在读
 
-🚀 **总门户**：[Interactive Science & AI Lab Hub](https://wwwqqs37.github.io/lab-hub/)（一键浏览全部 11 个零依赖交互科学实验室 + `mirror-universe`）
+🚀 **总门户**：[Interactive Science & AI Lab Hub](https://wwwqqs37.github.io/lab-hub/)（一键浏览全部 13 个零依赖交互实验室（含生活设计/音频工具） + `mirror-universe`）
 
 </div>
 
@@ -28,7 +28,9 @@
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
-| [lab-hub](https://github.com/wwwqqs37/lab-hub)（[在线访问](https://wwwqqs37.github.io/lab-hub/)） | 交互式科学计算与 AI 实验室总门户：聚合全部 11 个交互实验室与 `mirror-universe`，支持学科分类筛选、关键词搜索与专属 SVG 缩略图 | HTML · CSS · JS · GitHub Pages |
+| [palette-lab](https://github.com/wwwqqs37/palette-lab)（[在线体验](https://wwwqqs37.github.io/palette-lab/)） | 照片取色与无障碍配色器：拖入本地照片在 **CIELAB** 感知均匀空间跑 **K-Means++** 聚类提取色盘、实时 UI 主题预览、**WCAG 2.1 两两对比度矩阵**、红/绿/蓝色盲模拟与一键复制 CSS 变量；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Color Science |
+| [synth-lab](https://github.com/wwwqqs37/synth-lab)（[在线体验](https://wwwqqs37.github.io/synth-lab/)） | Web Audio 掌上复音合成器与音序器：**Bjorklund 欧几里得节奏 `E(k,16)`** 4×16 音序器、实时示波器 & FFT 频谱、互动钢琴（`A–K` 键）与一键爵士和弦；带 `node --test` 单测与三平台 CI | JavaScript · Web Audio · DSP |
+| [lab-hub](https://github.com/wwwqqs37/lab-hub)（[在线访问](https://wwwqqs37.github.io/lab-hub/)） | 交互式科学计算与 AI 实验室总门户：聚合全部 13 个交互实验室与 `mirror-universe`，支持学科分类筛选、关键词搜索与专属 SVG 缩略图 | HTML · CSS · JS · GitHub Pages |
 | [neural-lab](https://github.com/wwwqqs37/neural-lab)（[在线体验](https://wwwqqs37.github.io/neural-lab/)） | 2D 神经网络决策边界实验台：纯 `Float64Array` 手写 MLP 反向传播 + Adam + L2 正则、实时决策边界热图与权重拓扑图、同心圆/XOR/双月弯/双螺旋；中心差分校验梯度误差 < 1e-7，同心圆与 XOR 达 100% 准确率 | JavaScript · Canvas · Deep Learning |
 | [chaos-lab](https://github.com/wwwqqs37/chaos-lab)（[在线体验](https://wwwqqs37.github.io/chaos-lab/)） | RK4 混沌动力学与非线性系统实验室：5 组微扰双摆（蝴蝶效应）、可拖拽旋转洛伦兹 3D 双轨吸引子、Logistic 分岔图与李雅普诺夫指数 `λ(r)`（标注 `r∞≈3.5699` 与周期 3 窗口）；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Chaos |
 | [fourier-lab](https://github.com/wwwqqs37/fourier-lab)（[在线体验](https://wwwqqs37.github.io/fourier-lab/)） | 傅里叶级数本轮绘形与复数 DFT 频谱实验室（灵感来自 3Blue1Brown）：自由手绘任意闭合图形自动弧长重采样、实时旋转本轮合成、`N=1..128` 谐波截断、`|cₖ|` 频谱柱状图与帕塞瓦尔能量占比；带 `node --test` 单测与三平台 CI | JavaScript · Canvas · Signal Processing |
